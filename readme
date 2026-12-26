@@ -1,0 +1,30 @@
+# StudySweep
+
+**Screenshot it. It sorts itself.** A free menu bar app that files your screenshots into folders.
+
+Needs macOS 14 or later.
+
+## Install
+1. Download `StudySweep.dmg` from **Releases**.
+2. Open it and drag StudySweep into Applications.
+3. Open StudySweep. macOS will block it because it is not checked by Apple.
+4. If you trust it, go to **System Settings → Privacy & Security**, scroll to Security and click **Open Anyway**.
+
+## Use
+1. Click the camera icon in the menu bar.
+2. Choose your screenshot folder (usually Desktop) and allow access.
+3. Take a screenshot with ⌘⇧4. It moves to `StudySweep/<jar name>`.
+4. If asked, pick a jar. Press **Undo** if it is wrong.
+
+Shortcuts: **⌃⌥S** study, **⌃⌥W** work, **⌃⌥1** study apps.
+
+## Permissions
+Access to the folder you choose. Screen Recording is needed only for the camera button. No accessibility permission is needed.
+
+## Privacy
+Screenshots are processed on your Mac. Nothing is collected or uploaded. Your folder choice, shortcuts, jars and learned words are stored on your Mac.
+
+## Terms of use
+StudySweep is free for personal use and provided "as is", without warranty of any kind. It moves files and can sort them wrongly, so keep backups of anything important. To the extent the law allows, the developer is not liable for loss or damage from using it. Do not sell or re-upload the app without permission.
+
+© 2026 Samarth Tiwari. Contact: [tiwarisamarth2008@gmail.com]
